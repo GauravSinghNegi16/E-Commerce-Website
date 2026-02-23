@@ -1,0 +1,23 @@
+@import "tailwindcss";
+/* ---------- STOP SELECTION ---------- */
+* {
+  user-select: none;
+}
+
+input,
+textarea {
+  user-select: text;
+}
+
+/* ---------- HIDE SCROLLBAR ---------- */
+::-webkit-scrollbar {
+  display: none;
+}
+
+html {
+  scrollbar-width: none;
+}
+
+body {
+  -ms-overflow-style: none;
+}
